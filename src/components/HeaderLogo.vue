@@ -26,7 +26,7 @@ import logoUrl from "../assets/logo.svg";
 img {
   height: 32px;
   width: 32px;
-  border-radius: 4px;
+  border-radius: 8px;
   user-select: none;
 }
 
