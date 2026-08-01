@@ -31,10 +31,6 @@ VITE_API_URL=your_consumet_api_url
 
 # CORS proxy URL (e.g. https://github.com/warren-bank/node-HLS-Proxy)
 VITE_CORS_PROXY_URL=your_cors_proxy_url
-
-# Iframe provider URLs. Works with any provider using the /[anilistId]/[episodeId]/[subOrDub] structure (e.g. vidnest.fun or animeplay.cfd)
-VITE_EMBED_PLAYER_URL=embed_provider_1_url
-VITE_OTHER_EMBED_PLAYER_URL=embed_provider_2_url
 ```
 
 ### Run

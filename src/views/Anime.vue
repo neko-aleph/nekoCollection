@@ -27,12 +27,6 @@ const selectedEpisode = ref(0);
 
 const isMobile = useMobile();
 
-function incrementEpisode() {
-  if (selectedEpisode.value < data.value.currentEpisode - 1) {
-    selectedEpisode.value++;
-  }
-}
-
 const season = computed(() =>
   data.value.season == null || data.value.releaseDate == null
     ? "Unknown"
@@ -57,7 +51,6 @@ const filteredRecommendations = computed(() =>
         <EpisodePlayer
           :episode-number="selectedEpisode + 1"
           :episodes-fetched="data?.currentEpisode"
-          @episode-ended="incrementEpisode"
         />
         <EpisodeSelect
           v-if="data?.currentEpisode && isFinished"
@@ -102,7 +95,7 @@ const filteredRecommendations = computed(() =>
       <SourceSelectButtons
         v-if="data && isFinished"
         format="anime"
-        :sources="['HD-1', 'HD-2', 'HD-3']"
+        :sources="['HD-1', 'HD-2', 'HD-3', 'HD-4']"
         class="episode-source"
       />
       <Placeholder v-else :width="177" :height="53" />
@@ -110,7 +103,6 @@ const filteredRecommendations = computed(() =>
         <EpisodePlayer
           :episode-number="selectedEpisode + 1"
           :episodes-fetched="data?.currentEpisode"
-          @episode-ended="incrementEpisode"
         />
         <EpisodeSelectCompact
           v-if="data?.currentEpisode && isFinished"
