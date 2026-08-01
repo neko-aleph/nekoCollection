@@ -27,7 +27,7 @@ watch(
   width: 76px;
 }
 
-@media (max-width: 1239px) {
+@media (max-width: var(--max-width-mobile)) {
   .format-select {
     width: 89px;
   }

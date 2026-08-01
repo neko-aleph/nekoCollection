@@ -26,14 +26,14 @@ const isMobile = useMobile();
 <style scoped>
 header {
   height: 52px;
-  border-bottom: 1px solid var(--bd0);
+  border-bottom: 1px solid var(--color-border);
   box-sizing: border-box;
   display: flex;
   flex-direction: row;
   justify-content: center;
   position: sticky;
   top: 0;
-  background: var(--bg0-ee);
+  background: var(--color-background-transparent);
   backdrop-filter: blur(16px);
   z-index: 1;
 }
@@ -53,7 +53,7 @@ header {
   gap: 5px;
 }
 
-@media (max-width: 1239px) {
+@media (max-width: var(--max-width-mobile)) {
   header {
     height: 60px;
   }

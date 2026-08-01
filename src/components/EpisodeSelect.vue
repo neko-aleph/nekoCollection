@@ -27,14 +27,14 @@ function select(id: number) {
 .episodes {
   display: flex;
   flex-direction: column;
-  background: var(--bg0);
-  color: var(--fg0);
-  border-radius: 8px;
+  background: var(--color-background-primary);
+  color: var(--color-foreground-primary);
+  border-radius: var(--border-radius-normal);
   height: 384px;
   width: 150px;
   overflow: hidden;
   overflow-y: scroll;
-  outline: 1px solid var(--bd0);
+  outline: 1px solid var(--color-border);
   outline-offset: -1px;
 }
 
@@ -45,24 +45,24 @@ function select(id: number) {
   padding-left: 10px;
   height: 32px;
   width: 150px;
-  background: var(--bg0);
-  border: none;
-  outline: 1px solid var(--bd0);
+  background: var(--color-background-primary);
+  border: var(--border-none);
+  outline: 1px solid var(--color-border);
   flex: 0 0 auto;
   transition: background 0.2s ease-in-out;
 }
 
 .episode:hover {
-  background: var(--bg1);
+  background: var(--color-background-secondary);
   cursor: pointer;
 }
 
 .active {
-  background: var(--fg0);
-  color: var(--bg0);
+  background: var(--color-foreground-primary);
+  color: var(--color-background-primary);
 }
 
 .active:hover {
-  background: var(--fg0);
+  background: var(--color-foreground-primary);
 }
 </style>

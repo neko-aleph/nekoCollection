@@ -26,7 +26,7 @@ import logoUrl from "../assets/logo.svg";
 img {
   height: 32px;
   width: 32px;
-  border-radius: 8px;
+  border-radius: var(--border-radius-normal);
   user-select: none;
 }
 
@@ -34,6 +34,6 @@ span {
   font-family: var(--font-jp), sans-serif;
   font-size: 16px;
   font-weight: 400;
-  color: var(--fg0);
+  color: var(--color-foreground-primary);
 }
 </style>

@@ -35,12 +35,12 @@ function changeSource(source: string) {
 }
 
 .source-select-button.selected {
-  background: var(--fg0);
-  color: var(--bg0);
+  background: var(--color-foreground-primary);
+  color: var(--color-background-primary);
 }
 
 .source-select-button.selected:hover {
-  background: var(--fg0);
-  color: var(--bg0);
+  background: var(--color-foreground-primary);
+  color: var(--color-background-primary);
 }
 </style>

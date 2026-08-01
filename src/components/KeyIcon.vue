@@ -1,4 +1,5 @@
-<script setup lang="ts"></script>
+<script setup lang="ts">
+</script>
 
 <template>
   <div class="icon">
@@ -10,9 +11,9 @@
 .icon {
   height: 20px;
   width: 20px;
-  background: var(--bg0);
-  border: 1px solid var(--bd0);
-  border-radius: 2px;
+  background: var(--color-background-primary);
+  border: var(--border-normal);
+  border-radius: var(--border-radius-small);
   box-sizing: border-box;
   display: flex;
   justify-content: center;

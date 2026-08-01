@@ -85,21 +85,21 @@ onKeyStroke("ArrowUp", (e) => {
 
 .pages {
   gap: 0;
-  outline: 1px solid var(--bd0);
+  outline: 1px solid var(--color-border);
   outline-offset: -1px;
-  border-radius: 8px;
+  border-radius: var(--border-radius-normal);
   overflow: hidden;
   overflow-y: scroll;
   width: 650px;
   flex-shrink: 0;
   height: calc(100vh - 192px);
-  background: var(--bg1);
+  background: var(--color-background-secondary);
   background-image: linear-gradient(
     to right,
-    var(--bg1) 0%,
-    var(--wv0) 20%,
-    var(--bg1) 40%,
-    var(--bg1) 100%
+    var(--color-background-secondary) 0%,
+    var(--color-wave) 20%,
+    var(--color-background-secondary) 40%,
+    var(--color-background-secondary) 100%
   );
   background-repeat: no-repeat;
   background-size: 200% 100%;
@@ -107,7 +107,7 @@ onKeyStroke("ArrowUp", (e) => {
 }
 
 .pages:has(.page) {
-  background: var(--bg1);
+  background: var(--color-background-secondary);
   background-image: none !important;
   animation: none !important;
 }
@@ -127,7 +127,7 @@ onKeyStroke("ArrowUp", (e) => {
   gap: 10px;
 }
 
-@media (max-width: 1239px) {
+@media (max-width: var(--max-width-mobile)) {
   .content {
     flex-direction: column;
     width: 100vw;

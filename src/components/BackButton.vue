@@ -28,7 +28,7 @@ const route = useRoute();
   text-decoration: none;
   transition: text-decoration-color 0.2s ease;
   align-items: center;
-  color: var(--fg0);
+  color: var(--color-foreground-primary);
 }
 
 .material-symbols-outlined {
@@ -44,6 +44,6 @@ const route = useRoute();
 }
 
 .back-button:visited {
-  color: var(--fg0);
+  color: var(--color-foreground-primary);
 }
 </style>

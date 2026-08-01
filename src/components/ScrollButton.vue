@@ -17,14 +17,14 @@ defineProps<{
   font-family: "Material Symbols Outlined", sans-serif !important;
   height: 32px;
   width: 32px;
-  background: var(--bg0);
-  border: 1px solid var(--bd0);
-  border-radius: 8px;
+  background: var(--color-background-primary);
+  border: var(--border-normal);
+  border-radius: var(--border-radius-normal);
   box-sizing: border-box;
   font-size: 20px;
 }
 
-@media (max-width: 1239px) {
+@media (max-width: var(--max-width-mobile)x) {
   .scroll-button {
     height: 40px;
     width: 40px;

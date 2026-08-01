@@ -103,7 +103,7 @@ const currentChapter = computed(() => {
   gap: 5px;
 }
 
-@media (max-width: 1239px) {
+@media (max-width: var(--max-width-mobile)) {
   .chapter-select {
     width: min(calc(100vw - 130px), 400px);
   }

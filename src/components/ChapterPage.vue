@@ -20,6 +20,6 @@ defineProps<{
 .page {
   width: 100%;
   object-fit: contain;
-  background: var(--bg1);
+  background: var(--color-background-secondary);
 }
 </style>

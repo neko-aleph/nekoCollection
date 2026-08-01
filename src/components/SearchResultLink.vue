@@ -27,16 +27,16 @@ defineProps<{
   height: 187px;
   width: 100px;
   text-decoration: none;
-  color: var(--fg0);
+  color: var(--color-foreground-primary);
 }
 
 .search-result:visited {
-  color: var(--fg0);
+  color: var(--color-foreground-primary);
 }
 
 .search-result:hover .title-cover {
   transform: translate(0, -5px);
-  outline: 2px solid var(--fg0);
+  outline: 2px solid var(--color-foreground-primary);
 }
 
 .title-cover {
@@ -57,20 +57,20 @@ defineProps<{
   word-break: break-word;
 }
 
-@media (max-width: 1239px) {
+@media (max-width: var(--max-width-mobile)) {
   .search-result {
     height: 70px;
     width: calc(100vw - 40px);
     max-width: 400px;
     gap: 10px;
     flex-direction: row;
-    outline: 1px solid var(--bd0);
-    border-radius: 8px;
+    outline: 1px solid var(--color-border);
+    border-radius: var(--border-radius-normal);
     outline-offset: -1px;
   }
 
   .search-result:hover {
-    background: var(--bg1);
+    background: var(--color-background-secondary);
   }
 
   .search-result:hover .title-cover {
@@ -82,7 +82,7 @@ defineProps<{
     height: 70px;
     width: 48px;
     flex-shrink: 0;
-    border-radius: 8px 0 0 8px;
+    border-radius: var(--border-radius-one-side);
     box-sizing: border-box;
   }
 

@@ -16,9 +16,9 @@ const props = defineProps<{
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: var(--bg1);
-  border: 1px solid var(--bd0);
-  border-radius: 8px;
+  background-color: var(--color-background-secondary);
+  border: var(--border-normal);
+  border-radius: var(--border-radius-normal);
   box-sizing: border-box;
 }
 </style>

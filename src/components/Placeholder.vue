@@ -17,16 +17,16 @@ const props = defineProps<{
   width: v-bind(props.width + "px");
   height: v-bind(props.height + "px");
   margin-top: v-bind(props.marginTop + "px");
-  background: var(--bg1);
-  border-radius: 8px;
-  border: 1px solid var(--bd0);
+  background: var(--color-background-secondary);
+  border-radius: var(--border-radius-normal);
+  border: var(--border-normal);
   box-sizing: border-box;
   background-image: linear-gradient(
     to right,
-    var(--bg1) 0%,
-    var(--wv0) 20%,
-    var(--bg1) 40%,
-    var(--bg1) 100%
+    var(--color-background-secondary) 0%,
+    var(--color-wave) 20%,
+    var(--color-background-secondary) 40%,
+    var(--color-background-secondary) 100%
   );
   background-repeat: no-repeat;
   background-size: 200% 100%;
@@ -42,7 +42,7 @@ const props = defineProps<{
   }
 }
 
-@media (max-width: 1239px) {
+@media (max-width: var(--max-width-mobile)) {
   .placeholder {
     max-width: min(calc(100vw - 40px), 400px);
   }

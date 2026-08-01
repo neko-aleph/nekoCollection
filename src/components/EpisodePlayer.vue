@@ -41,7 +41,7 @@ iframe {
   width: 680px;
 }
 
-@media (max-width: 1239px) {
+@media (max-width: var(--max-width-mobile)) {
   .player {
     width: min(calc(100vw - 40px), 400px);
     height: min(calc((100vw - 40px) / 9 * 16), 225px);

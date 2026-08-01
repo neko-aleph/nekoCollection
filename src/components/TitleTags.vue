@@ -22,15 +22,15 @@ defineProps<{
 .title-tags {
   width: 338px;
   padding: 10px;
-  border: 1px solid var(--bd0);
-  border-radius: 8px;
+  border: var(--border-normal);
+  border-radius: var(--border-radius-normal);
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
   gap: 5px;
 }
 
-@media (max-width: 1239px) {
+@media (max-width: var(--max-width-mobile)) {
   .title-tags {
     width: min(calc(100vw - 40px), 400px);
   }

@@ -9,8 +9,8 @@
 
 <style scoped>
 footer {
-  background: var(--bg1);
-  border-top: 1px solid var(--bd0);
+  background: var(--color-background-secondary);
+  border-top: 1px solid var(--color-border);
   box-sizing: border-box;
   height: 100px;
   display: flex;
@@ -25,7 +25,7 @@ p {
   text-align: center;
 }
 
-@media (max-width: 1239px) {
+@media (max-width: var(--max-width-mobile)) {
   footer {
     height: 150px;
   }

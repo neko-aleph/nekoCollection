@@ -115,10 +115,10 @@ onMounted(() => {
 .options {
   width: 100%;
   max-height: 384px;
-  border-radius: 8px;
+  border-radius: var(--border-radius-normal);
   overflow: hidden;
   overflow-y: scroll;
-  outline: 1px solid var(--bd0);
+  outline: 1px solid var(--color-border);
   outline-offset: -1px;
   display: flex;
   flex-direction: column;
@@ -136,9 +136,9 @@ onMounted(() => {
 }
 
 .option {
-  border-radius: 0;
-  border: none;
-  outline: 1px solid var(--bd0);
+  border-radius: var(--border-radius-zero);
+  border: var(--border-none);
+  outline: 1px solid var(--color-border);
   flex: 0 0 auto;
 }
 
@@ -156,7 +156,7 @@ onMounted(() => {
   display: block;
 }
 
-@media (max-width: 1239px) {
+@media (max-width: var(--max-width-mobile)) {
   .options {
     top: 39px;
   }

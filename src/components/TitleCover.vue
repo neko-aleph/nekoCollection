@@ -15,9 +15,9 @@ defineProps<{
 .cover {
   width: 180px;
   height: 270px;
-  background: var(--bg1);
-  border: 1px solid var(--bd0);
-  border-radius: 8px;
+  background: var(--color-background-secondary);
+  border: var(--border-normal);
+  border-radius: var(--border-radius-normal);
   box-sizing: border-box;
   object-fit: cover;
 }

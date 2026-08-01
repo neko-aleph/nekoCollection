@@ -30,15 +30,15 @@ a {
 img {
   width: 20px;
   height: 20px;
-  border: 1px solid var(--bd0);
-  border-radius: 2px;
+  border: var(--border-normal);
+  border-radius: var(--border-radius-small);
   box-sizing: border-box;
   position: absolute;
   top: 5px;
   left: 5px;
 }
 
-@media (max-width: 1239px) {
+@media (max-width: var(--max-width-mobile)) {
   .link-button {
     width: 100%;
   }

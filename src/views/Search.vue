@@ -61,7 +61,7 @@ useIntersectionObserver(sentinel, async ([entry]) => {
   height: 10px;
 }
 
-@media (max-width: 1239px) {
+@media (max-width: var(--max-width-mobile)) {
   .search-results {
     width: min(calc(100vw - 40px), 400px);
     flex-direction: column;

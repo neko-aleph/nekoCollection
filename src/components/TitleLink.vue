@@ -48,7 +48,7 @@ defineProps<{
 }
 
 .link:visited {
-  color: var(--fg0);
+  color: var(--color-foreground-primary);
 }
 
 .link-info {
@@ -73,7 +73,7 @@ defineProps<{
   word-break: break-word;
 }
 
-@media (max-width: 1239px) {
+@media (max-width: var(--max-width-mobile)) {
   .link {
     min-width: min(calc(100vw - 40px), 400px);
     max-width: 400px !important;

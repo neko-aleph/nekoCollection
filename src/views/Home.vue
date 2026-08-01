@@ -39,7 +39,7 @@ const isMobile = useMobile();
   align-items: flex-end;
 }
 
-@media (max-width: 1239px) {
+@media (max-width: var(--max-width-mobile)) {
   .home {
     width: 100vw;
   }

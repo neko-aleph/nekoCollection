@@ -60,20 +60,20 @@ input {
   width: 300px;
   padding-left: 10px;
   padding-right: 31px;
-  background: var(--bg0);
-  border: 1px solid var(--bd0);
+  background: var(--color-background-primary);
+  border: var(--border-normal);
   box-sizing: border-box;
-  border-radius: 8px;
+  border-radius: var(--border-radius-normal);
   outline: 1px solid transparent;
   outline-offset: -1px;
   font-family: var(--font-sans), sans-serif;
-  color: var(--fg0);
+  color: var(--color-foreground-primary);
   transition: outline 0.2s ease-in-out;
   text-transform: capitalize;
 }
 
 input:focus {
-  outline: 2px solid var(--fg0);
+  outline: 2px solid var(--color-foreground-primary);
 }
 
 .wrapper {
@@ -88,7 +88,7 @@ input:focus {
   top: 6px;
 }
 
-@media (max-width: 1239px) {
+@media (max-width: var(--max-width-mobile)) {
   input {
     font-size: 16px;
     width: min(calc(100vw - 134px), 306px);
