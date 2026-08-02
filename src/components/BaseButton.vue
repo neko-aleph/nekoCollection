@@ -26,7 +26,7 @@
   background: var(--color-background-tertiary);
 }
 
-@media (max-width: var(--max-width-mobile)) {
+@media (max-width: 1239px) {
   .base-button {
     font-size: 16px;
     height: 40px;

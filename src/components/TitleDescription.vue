@@ -24,7 +24,7 @@ p {
   -webkit-line-clamp: 7 !important;
 }
 
-@media (max-width: var(--max-width-mobile)) {
+@media (max-width: 1239px) {
   p {
     width: min(calc(100vw - 40px), 400px);
   }

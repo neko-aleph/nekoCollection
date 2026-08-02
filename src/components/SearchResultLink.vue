@@ -57,7 +57,7 @@ defineProps<{
   word-break: break-word;
 }
 
-@media (max-width: var(--max-width-mobile)) {
+@media (max-width: 1239px) {
   .search-result {
     height: 70px;
     width: calc(100vw - 40px);

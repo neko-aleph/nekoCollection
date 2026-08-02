@@ -53,7 +53,7 @@ header {
   gap: 5px;
 }
 
-@media (max-width: var(--max-width-mobile)) {
+@media (max-width: 1239px) {
   header {
     height: 60px;
   }

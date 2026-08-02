@@ -42,7 +42,7 @@ const props = defineProps<{
   }
 }
 
-@media (max-width: var(--max-width-mobile)) {
+@media (max-width: 1239px) {
   .placeholder {
     max-width: min(calc(100vw - 40px), 400px);
   }

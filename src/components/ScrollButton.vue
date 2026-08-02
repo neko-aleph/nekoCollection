@@ -24,7 +24,7 @@ defineProps<{
   font-size: 20px;
 }
 
-@media (max-width: var(--max-width-mobile)x) {
+@media (max-width: 1239px) {
   .scroll-button {
     height: 40px;
     width: 40px;

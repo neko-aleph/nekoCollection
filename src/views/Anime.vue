@@ -184,7 +184,7 @@ const filteredRecommendations = computed(() =>
   flex-wrap: wrap;
 }
 
-@media (max-width: var(--max-width-mobile)) {
+@media (max-width: 1239px) {
   .content {
     flex-direction: column;
     width: 100vw;

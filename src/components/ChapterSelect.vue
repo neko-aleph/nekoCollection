@@ -52,7 +52,7 @@ const route = useRoute();
   text-overflow: ellipsis;
 }
 
-@media (max-width: var(--max-width-mobile)) {
+@media (max-width: 1239px) {
   .chapter-button {
     width: min(calc(100vw - 40px), 400px);
   }

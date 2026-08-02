@@ -65,7 +65,7 @@ h2 {
   right: 0;
 }
 
-@media (max-width: var(--max-width-mobile)) {
+@media (max-width: 1239px) {
   .links {
     width: min(calc(100vw - 40px), 400px);
   }

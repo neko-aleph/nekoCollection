@@ -88,7 +88,7 @@ input:focus {
   top: 6px;
 }
 
-@media (max-width: var(--max-width-mobile)) {
+@media (max-width: 1239px) {
   input {
     font-size: 16px;
     width: min(calc(100vw - 134px), 306px);

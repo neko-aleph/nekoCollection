@@ -24,7 +24,7 @@ const route = useRoute();
   padding-bottom: 20px;
 }
 
-@media (max-width: var(--max-width-mobile)) {
+@media (max-width: 1239px) {
   .container {
     min-height: calc(100vh - 230px);
     width: 100vw;

@@ -25,7 +25,7 @@ p {
   text-align: center;
 }
 
-@media (max-width: var(--max-width-mobile)) {
+@media (max-width: 1239px) {
   footer {
     height: 150px;
   }

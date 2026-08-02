@@ -156,7 +156,7 @@ onMounted(() => {
   display: block;
 }
 
-@media (max-width: var(--max-width-mobile)) {
+@media (max-width: 1239px) {
   .options {
     top: 39px;
   }

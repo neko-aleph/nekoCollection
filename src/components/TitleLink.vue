@@ -73,7 +73,7 @@ defineProps<{
   word-break: break-word;
 }
 
-@media (max-width: var(--max-width-mobile)) {
+@media (max-width: 1239px) {
   .link {
     min-width: min(calc(100vw - 40px), 400px);
     max-width: 400px !important;

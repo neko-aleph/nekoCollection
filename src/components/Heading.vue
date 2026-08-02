@@ -32,7 +32,7 @@ h1 {
   line-height: 32px;
 }
 
-@media (max-width: var(--max-width-mobile)) {
+@media (max-width: 1239px) {
   h1 {
     width: 100%;
     max-width: 400px;

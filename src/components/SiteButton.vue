@@ -38,7 +38,7 @@ img {
   left: 5px;
 }
 
-@media (max-width: var(--max-width-mobile)) {
+@media (max-width: 1239px) {
   .link-button {
     width: 100%;
   }
